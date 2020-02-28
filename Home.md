@@ -9,7 +9,7 @@ Welcome to the CSL_Guadalajara wiki!
 
 ## C1: Access to Help and Surveillance
 * Police 
-## C2: Access to Help and Surveillance
+## C2: Visibility and Safe Mobility
  * Artificial Lighting
 ## C7: AntiSocial Behavior
  * Maintenance
